@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arazrasaee.github.io/zero-to-ascent/sitemap.xml
