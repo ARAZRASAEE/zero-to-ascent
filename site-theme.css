@@ -1,0 +1,23 @@
+:root{--bg:#f5f2ea;--paper:#fffdf8;--white:#fffdf8;--ink:#242a24;--muted:#667064;--green:#244b39;--forest:#244b39;--moss:#829376;--rust:#b95c3b;--sun:#e8c775;--line:#ddd8ca;--shadow:0 18px 46px #20342715;color-scheme:light}
+html{scroll-behavior:smooth}body{background-color:var(--bg)}
+.topline{background:linear-gradient(100deg,#203d30,#315b43);letter-spacing:.2px}
+.logo-icon{background:linear-gradient(145deg,#c86d49,#a9472e);box-shadow:0 5px 13px #a9472e35}
+.nav-cta,.nav a:last-child{border-radius:999px;transition:background-color .2s ease,border-color .2s ease,transform .2s ease}
+.nav-cta:hover,.nav a:last-child:hover{background:#e9e5d9;border-color:#91a08c;transform:translateY(-1px)}
+.btn{border-radius:999px;box-shadow:0 7px 18px #244b3920;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 11px 24px #244b3933;background:#1b382a}
+.btn.light{box-shadow:none}.btn.light:hover{background:#ece8dc}
+.cover{border-radius:26px;overflow:hidden;background-color:#485b46!important;background-image:linear-gradient(0deg,#12251fc9 0%,#12251f08 52%),url('climbing-hero.webp')!important;background-size:cover!important;background-position:center 43%!important;box-shadow:0 24px 58px #15251f35;isolation:isolate}
+.cover:before{content:"";position:absolute;inset:16px;border:1px solid #ffffff66;border-radius:17px;pointer-events:none;z-index:1}
+.cover-caption{z-index:2}.cover-caption span{display:grid;place-items:center;width:40px;height:40px;border:1px solid #ffffff88;border-radius:50%;transition:transform .2s ease}.cover:hover .cover-caption span{transform:translate(-3px,-3px)}
+.journey-item,.type,.faq details,.card{border-radius:16px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.journey-item:hover,.type:hover,.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c6cdbd}
+.card{box-shadow:0 3px 14px #20342708}.card h2:before{content:"";display:inline-block;width:10px;height:10px;margin-left:10px;border-radius:3px;background:linear-gradient(135deg,var(--sun),var(--rust));transform:rotate(45deg);vertical-align:2px}
+.icon{border-radius:14px!important;background:linear-gradient(145deg,#e5eadc,#f4e8d6)!important;box-shadow:inset 0 0 0 1px #dce0d4;transition:transform .2s ease}.card:hover .icon{transform:rotate(-5deg) scale(1.05)}
+.toc a,.chips b{border-radius:999px!important;transition:background-color .2s ease,color .2s ease,transform .2s ease}.toc a:hover,.chips b:hover{background:#dce4d8;color:var(--green);transform:translateY(-1px)}
+.box,.callout,.caution{border-radius:0 14px 14px 0}.side,.callout{border-radius:17px}.lead-panel{background:linear-gradient(140deg,#203d30,#2e5940);box-shadow:0 18px 42px #203d3025}.lead-form button{border-radius:999px;transition:transform .2s ease,filter .2s ease}.lead-form button:hover{transform:translateY(-1px);filter:brightness(1.04)}
+.foot,.footer{background:linear-gradient(110deg,#1b2820,#253a2b)}
+:where(a,button,input,select,textarea):focus-visible{outline:3px solid #d49b54;outline-offset:3px}
+.wrap>.hero:after{content:"";display:block;width:min(300px,75%);height:9px;margin-top:24px;border-radius:99px;background:linear-gradient(90deg,#e7c576 0 18%,#b95c3b 18% 37%,#829376 37% 100%);opacity:.9}
+@media(max-width:760px){.cover{border-radius:20px}.cover:before{inset:11px;border-radius:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
